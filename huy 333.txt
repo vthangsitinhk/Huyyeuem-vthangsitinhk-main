@@ -1,0 +1,26 @@
+IS_CUSTOM_UI_MODE = true
+CUSTOM_UI_MODE_DATA = {
+    Name = "Huy hub",
+    Theme = "Darker",
+    Logo = "rbxassetid://108865791285850",
+    Background = "rbxassetid://122624454026347",
+    YouTube = "lồn ",
+    Discord = "cc",
+    WelcomeMessage = {
+        "lọ cùng trần hà linh",
+        "BY huy"
+    },
+    TrailIcon = "dí trần hà linh",
+    ToggleIcon = "rbxassetid://123613996022560",
+    CommunityIcon = "rbxassetid://123613996022560",
+    Contributers = {
+        "huy hub"
+    },
+    IntroText = "Preparing your HUB for an amazing experience.",
+    GetKeyLink = "https://link4m.com/V9p4F",
+    TutorialLink = "https://bom.so/XtoI3F",
+}
+
+
+script_key = "KEY"; -- A key might be required, if not, delete this line.
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/85e904ae1ff30824c1aa007fc7324f8f.lua"))()
